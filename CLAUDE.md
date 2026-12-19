@@ -200,7 +200,8 @@ The code is a src layout, per the workspace convention: the package is
 ## Testing
 
 ```bash
-uv run python -m pytest -q
+uv run python -m pytest -q                 # the full suite, before a PR
+uv run python -m pytest -q -m "not slow"   # quick core while developing (slow tests are @pytest.mark.slow)
 ```
 
 `pytest` is declared in `[dependency-groups]`, which `uv sync` installs by
