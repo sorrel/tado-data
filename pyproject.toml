@@ -19,6 +19,7 @@ dev = [
 # Dependency groups are installed by `uv sync` where extras are not, so a
 # plain `uv run python -m pytest` works without remembering `--extra dev`.
 [tool.pytest.ini_options]
+markers = ['slow: takes a second or more; the quick core run (pytest -m "not slow") leaves it out']
 testpaths = ["tests"]
 pythonpath = ["src", "."]
 
