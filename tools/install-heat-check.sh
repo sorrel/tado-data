@@ -6,6 +6,7 @@
 # Fills in tools/heat-check.plist.template with this Mac's paths, writes it to
 # ~/Library/LaunchAgents and loads it. Safe to run again after moving the repo.
 set -euo pipefail
+echo; trap echo EXIT  # a blank line before and after everything printed
 
 LABEL="uk.local.tado-data.heat-check"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
