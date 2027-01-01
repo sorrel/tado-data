@@ -78,6 +78,8 @@ On 11 November 2026, the hall valve `VA2062453504` reported `LOW` with batteries
 
 On 1 January 2027, the same hall valve reported `LOW` again, only 50 days after that new set (Procell Constant) went in on 12 November. Both cells measured 80% (recorded with `battery-reading`), and the valve was back to `NORMAL` the same day with no replacement recorded. Tested by hand that day, the hall valve was very firm. A stiff valve makes the motor work harder and so draw more current, which may be why this one warns so early (likely, not confirmed).
 
+The hall valve was also showing `E4`, which [Tado says](https://support.tado.com/en/articles/3482479-my-smart-radiator-thermostat-displays-an-e1-e2-or-e4-error-how-can-i-fix-this) means it found too little travel between the valve's open and closed positions, which can mean limescale is blocking the valve. The pin was pushed in and out several times on 1 January 2027, as Tado's guide advises. If this valve now lasts a normal time before its next `LOW`, stiffness was probably the cause.
+
 All three cases point to the same thing: Tado warns early, leaving a long window to change the batteries.
 
 The likeliest explanation (not confirmed) is voltage under load. A charge meter applies a light load, but the valve probably measures while its motor is running, when a part-used alkaline cell sags much further. Three things make that sag worse: a stiff valve (as in the hall), dirty or loose contacts (taking the batteries out and refitting them wipes the contacts, which may be why `VA0149052928` went back to `NORMAL`) and cold weather.
