@@ -74,9 +74,13 @@ OAuth2 Device Code Grant flow (required by Tado since March 2025):
 
 On 9 November 2026, valve `VA0149052928` reported `LOW` after 204 days. Its two non-rechargeable batteries were taken out, both measured 90% on a charge meter, and they were put back in. Batteries reading 10% have also been seen to work well, so the meter's percentage does not reliably match what the valve reacts to.
 
-On 11 November 2026, the hall valve `VA2062453504` reported `LOW` with batteries measuring 30% and 40%; they were left in at first and replaced the next day. Both readings are recorded with `battery-reading`. Both cases point to the same thing: Tado warns early, leaving a long window to change the batteries.
+On 11 November 2026, the hall valve `VA2062453504` reported `LOW` with batteries measuring 30% and 40%; they were left in at first and replaced the next day. Both readings are recorded with `battery-reading`.
 
-The likeliest explanation (not confirmed) is voltage under load. A charge meter applies a light load, but the valve probably measures while its motor is running, when a part-used alkaline cell sags much further. Two things make that sag worse: dirty or loose contacts (taking the batteries out and refitting them wipes the contacts, which may be why `VA0149052928` went back to `NORMAL`) and cold weather.
+On 1 January 2027, the same hall valve reported `LOW` again, only 50 days after that new set (Procell Constant) went in on 12 November. Both cells measured 80% (recorded with `battery-reading`), and the valve was back to `NORMAL` the same day with no replacement recorded. Tested by hand that day, the hall valve was very firm. A stiff valve makes the motor work harder and so draw more current, which may be why this one warns so early (likely, not confirmed).
+
+All three cases point to the same thing: Tado warns early, leaving a long window to change the batteries.
+
+The likeliest explanation (not confirmed) is voltage under load. A charge meter applies a light load, but the valve probably measures while its motor is running, when a part-used alkaline cell sags much further. Three things make that sag worse: a stiff valve (as in the hall), dirty or loose contacts (taking the batteries out and refitting them wipes the contacts, which may be why `VA0149052928` went back to `NORMAL`) and cold weather.
 
 What follows from this:
 
